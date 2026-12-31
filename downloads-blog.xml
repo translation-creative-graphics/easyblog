@@ -20,9 +20,9 @@
     <code>ca-ES</code>
     <name>Catalan</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_ca-ES.zip</download>
-    <size>71134</size>
+    <size>71135</size>
     <updated>2026-12-12 19:32:32</updated>
-    <progress>29</progress>
+    <progress>28</progress>
   </language>
   <language>
     <code>zh-CN</code>
@@ -44,7 +44,7 @@
     <code>hr-HR</code>
     <name>Croatian</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_hr-HR.zip</download>
-    <size>108706</size>
+    <size>108707</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>51</progress>
   </language>
@@ -68,8 +68,8 @@
     <code>nl-NL</code>
     <name>Dutch</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_nl-NL.zip</download>
-    <size>237310</size>
-    <updated>2026-12-12 19:32:32</updated>
+    <size>243820</size>
+    <updated>2026-12-31 12:37:28</updated>
     <progress>99</progress>
   </language>
   <language>
@@ -84,8 +84,8 @@
     <code>et-EE</code>
     <name>Estonian</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_et-EE.zip</download>
-    <size>27575</size>
-    <updated>2026-10-24 10:12:53</updated>
+    <size>29719</size>
+    <updated>2026-12-31 12:37:28</updated>
     <progress>10</progress>
   </language>
   <language>
@@ -100,23 +100,23 @@
     <code>fr-FR</code>
     <name>French</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_fr-FR.zip</download>
-    <size>183699</size>
-    <updated>2026-12-12 19:32:32</updated>
+    <size>190317</size>
+    <updated>2026-12-31 12:37:28</updated>
     <progress>84</progress>
   </language>
   <language>
     <code>de-DE</code>
     <name>German</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_de-DE.zip</download>
-    <size>223922</size>
-    <updated>2026-12-12 19:32:32</updated>
+    <size>238286</size>
+    <updated>2026-12-31 12:37:28</updated>
     <progress>98</progress>
   </language>
   <language>
     <code>el-GR</code>
     <name>Greek</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_el-GR.zip</download>
-    <size>204306</size>
+    <size>204307</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>87</progress>
   </language>
@@ -140,15 +140,15 @@
     <code>it-IT</code>
     <name>Italian</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_it-IT.zip</download>
-    <size>195917</size>
-    <updated>2026-12-12 19:32:32</updated>
+    <size>202408</size>
+    <updated>2026-12-31 12:37:28</updated>
     <progress>88</progress>
   </language>
   <language>
     <code>ja-JP</code>
     <name>Japanese</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_ja-JP.zip</download>
-    <size>149418</size>
+    <size>149419</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>67</progress>
   </language>
@@ -156,7 +156,7 @@
     <code>lv-LV</code>
     <name>Latvian</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_lv-LV.zip</download>
-    <size>25149</size>
+    <size>25150</size>
     <updated>2026-10-24 10:12:54</updated>
     <progress>0</progress>
   </language>
@@ -172,7 +172,7 @@
     <code>fa-IR</code>
     <name>Persian</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_fa-IR.zip</download>
-    <size>98157</size>
+    <size>98158</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>41</progress>
   </language>
@@ -180,7 +180,7 @@
     <code>pl-PL</code>
     <name>Polish</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_pl-PL.zip</download>
-    <size>152641</size>
+    <size>152642</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>68</progress>
   </language>
@@ -212,7 +212,7 @@
     <code>sk-SK</code>
     <name>Slovak</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_sk-SK.zip</download>
-    <size>63406</size>
+    <size>63407</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>27</progress>
   </language>
@@ -236,7 +236,7 @@
     <code>sv-SE</code>
     <name>Swedish</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_sv-SE.zip</download>
-    <size>145319</size>
+    <size>145320</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>71</progress>
   </language>
@@ -244,7 +244,7 @@
     <code>th-TH</code>
     <name>Thai</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_th-TH.zip</download>
-    <size>61571</size>
+    <size>61572</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>25</progress>
   </language>
@@ -252,7 +252,7 @@
     <code>tr-TR</code>
     <name>Turkish</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_tr-TR.zip</download>
-    <size>202000</size>
+    <size>202001</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>94</progress>
   </language>
@@ -268,7 +268,7 @@
     <code>vi-VN</code>
     <name>Vietnamese</name>
     <download>https://github.com/translation-creative-graphics/easyblog/releases/download/latest/com_easyblog_vi-VN.zip</download>
-    <size>149566</size>
+    <size>149567</size>
     <updated>2026-12-12 19:32:32</updated>
     <progress>63</progress>
   </language>
